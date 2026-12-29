@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бродът по пълномощно — Деян Динев | Безплатен прочит и аудио</title>
+  <meta name="description" content="„Бродът по пълномощно: Автономните агенти, хуманоидните роботи и моралният праг на 2027“ от Деян Динев. Прочети и чуй безплатно Предговора и Глава 1, и вземи пълната книга." />
+  <meta name="author" content="Деян Динев" />
+  <meta name="theme-color" content="#070b11" />
+  <link rel="canonical" href="https://deyan80.github.io/brodat-po-palnomoshtno/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="book" />
+  <meta property="og:locale" content="bg_BG" />
+  <meta property="og:title" content="Бродът по пълномощно — Деян Динев" />
+  <meta property="og:description" content="Автономните агенти, хуманоидните роботи и моралният праг на 2027. Безплатен прочит и студиен аудио запис на Предговора и Глава 1." />
+  <meta property="og:url" content="https://deyan80.github.io/brodat-po-palnomoshtno/" />
+  <meta property="og:image" content="https://deyan80.github.io/brodat-po-palnomoshtno/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Корица на книгата Бродът по пълномощно от Деян Динев" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Бродът по пълномощно — Деян Динев" />
+  <meta name="twitter:description" content="Автономните агенти, хуманоидните роботи и моралният праг на 2027. Безплатен прочит + аудио озвучаване." />
+  <meta name="twitter:image" content="https://deyan80.github.io/brodat-po-palnomoshtno/og-preview.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Global scroll progress -->
+  <div class="top-progress" aria-hidden="true"><div class="top-progress-bar" id="topProgressBar"></div></div>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>Бродът по пълномощно</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Отвори меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Основна навигация">
+        <a href="#visions">Визии</a>
+        <a href="#toc">Съдържание</a>
+        <a href="#reader">Безплатен прочит</a>
+        <a href="#teasers">Откъси</a>
+        <a href="#author">Авторът</a>
+        <a href="#buy" class="nav-cta">Купи · <span data-price>9,90 €</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. CINEMATIC HERO -->
+    <section class="hero" id="hero" data-zone="Начало · Корица">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline poster="poster-ford.jpg">
+          <source src="scene-ford.mp4" type="video/mp4" />
+        </video>
+        <canvas id="riverCanvas" class="river-canvas"></canvas>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker reveal-blur">
+            <span class="kicker-line"></span>
+            <span>ДЕЯН ДИНЕВ · ПЪРВО РАЗШИРЕНО ИЗДАНИЕ · 2027</span>
+          </div>
+
+          <h1 class="hero-title" data-split-chars>БРОДЪТ ПО ПЪЛНОМОЩНО</h1>
+
+          <p class="hero-tagline">
+            <span id="typewriterTarget" data-text="Автономните агенти, хуманоидните роботи и моралният праг на 2027"></span><span class="tw-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-lead reveal-mask">
+            До вчера машината говореше, а ти действаше. Към 2027 година тази граница се разтваря.
+            Философско-публицистична книга за мига, в който преставаме да питаме оракула и започваме да му даваме пълномощно за собствения си живот.
+          </p>
+
+          <div class="hero-actions reveal-blur">
+            <a href="#reader" class="btn btn-gold">
+              <span>Чети и слушай безплатно</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#buy" class="btn btn-ghost">
+              <span>Пълната книга · <strong data-price>9,90 €</strong></span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal-blur">
+            <div class="meta-pill"><strong>188</strong> страници</div>
+            <div class="meta-pill"><strong>12</strong> глави + Епилог</div>
+            <div class="meta-pill"><strong>Аудио</strong> прочит на безплатната част</div>
+          </div>
+        </div>
+
+        <div class="hero-book-stage">
+          <div class="book-3d-wrap" id="book3dWrap" aria-label="Интерактивна 3D корица на книгата Бродът по пълномощно">
+            <div class="book-3d" id="book3d">
+              <div class="book-front">
+                <img src="cover.jpg" alt="Корица на книгата Бродът по пълномощно от Деян Динев" width="900" height="1440" />
+                <div class="book-glare" id="bookGlare"></div>
+              </div>
+              <div class="book-spine" aria-hidden="true">
+                <span>БРОДЪТ ПО ПЪЛНОМОЩНО · ДЕЯН ДИНЕВ</span>
+              </div>
+              <div class="book-pages" aria-hidden="true"></div>
+            </div>
+            <div class="book-shadow" aria-hidden="true"></div>
+          </div>
+          <p class="book-hint">Движи курсора върху книгата · Пълно издание 2027</p>
+        </div>
+      </div>
+
+      <a href="#visions" class="scroll-cue" aria-label="Превърти надолу">
+        <span>Открий темите</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- 2. LIVING CINEMA THEMATIC SCENES -->
+    <section class="section visions-section" id="visions" data-zone="Визуални теми на книгата">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal-blur">АУДИОВИЗУАЛЕН ПРОЛОГ</span>
+          <h2 class="section-title reveal-mask">Три прага, които вече прекрачваме</h2>
+          <p class="section-sub reveal-blur">
+            Книгата не прогнозира далечна научна фантастика, а описва тихата промяна, която влиза в домовете, професиите и съвестта ни през 2027 година.
+          </p>
+        </div>
+
+        <div class="cinema-grid">
+          <article class="cinema-card reveal-blur">
+            <div class="cinema-frame">
+              <video autoplay muted loop playsinline poster="poster-agents.jpg">
+                <source src="scene-agents.mp4" type="video/mp4" />
+              </video>
+              <div class="cinema-vignette"></div>
+              <span class="cinema-num">01</span>
+            </div>
+            <div class="cinema-body">
+              <h3>Автономните агенти</h3>
+              <p>Дигиталният пълномощник вече има пароли, календар, платежна сметка и право да отговаря вместо теб. Къде свършва удобството и къде започва отчуждението от собствения глас?</p>
+            </div>
+          </article>
+
+          <article class="cinema-card reveal-blur">
+            <div class="cinema-frame">
+              <video autoplay muted loop playsinline poster="poster-robots.jpg">
+                <source src="scene-robots.mp4" type="video/mp4" />
+              </video>
+              <div class="cinema-vignette"></div>
+              <span class="cinema-num">02</span>
+            </div>
+            <div class="cinema-body">
+              <h3>Телесният обрат</h3>
+              <p>Софтуерът можеш да затвориш с капака на лаптопа. Хуманоидната машина, която дели с теб гравитацията в кухнята или болничната стая, променя самото значение на грижата.</p>
+            </div>
+          </article>
+
+          <article class="cinema-card reveal-blur">
+            <div class="cinema-frame">
+              <video autoplay muted loop playsinline poster="poster-threshold.jpg">
+                <source src="scene-threshold.mp4" type="video/mp4" />
+              </video>
+              <div class="cinema-vignette"></div>
+              <span class="cinema-num">03</span>
+            </div>
+            <div class="cinema-body">
+              <h3>Моралният праг</h3>
+              <p>Да преминеш реката сух, защото някой друг е нагазил вместо теб, звучи като триумф на комфорта — докато не осъзнаеш, че на отсрещния бряг не е пристигнал твоят живот.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FULL TABLE OF CONTENTS -->
+    <section class="section toc-section" id="toc" data-zone="Съдържание на книгата">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal-blur">ПЪЛНА СТРУКТУРА · 188 СТРАНИЦИ</span>
+          <h2 class="section-title reveal-mask">Съдържание на книгата</h2>
+          <p class="section-sub reveal-blur">
+            Предговорът и Глава 1 са напълно отворени за безплатно четене и слушане тук. Останалите 11 глави, Епилогът и двете практически приложения те очакват в пълното издание.
+          </p>
+        </div>
+
+        <div class="toc-grid" id="tocGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. FREE READING + STUDIO AUDIO PLAYER -->
+    <section class="section reader-section" id="reader" data-zone="Безплатен прочит и аудио">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal-blur">БЕЗПЛАТНА ЧАСТ · ПРЕДГОВОР + ГЛАВА 1</span>
+          <h2 class="section-title reveal-mask">Чети или слушай началото на книгата</h2>
+          <p class="section-sub reveal-blur">
+            Натисни „Пусни“ за студийния български аудио прочит — активният абзац се осветява в реално време. Кликни върху който и да е абзац, за да скочиш направо към него.
+          </p>
+        </div>
+
+        <!-- Sticky Audio & Reading Bar -->
+        <div class="player-dock" id="playerDock">
+          <div class="player-tabs" id="sectionTabs" role="tablist" aria-label="Избор на безплатна част"></div>
+
+          <div class="player-controls-row">
+            <div class="player-main-btns">
+              <button class="icon-btn" id="btnBack15" title="15 секунди назад" aria-label="15 секунди назад">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="8.5" y="15.5" font-size="7" fill="currentColor" stroke="none" font-family="Manrope">15</text></svg>
+              </button>
+              <button class="play-btn" id="btnPlayPause" aria-label="Пусни аудио прочита">
+                <svg class="ic-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="ic-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+              <button class="icon-btn" id="btnFwd15" title="15 секунди напред" aria-label="15 секунди напред">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/><text x="8.5" y="15.5" font-size="7" fill="currentColor" stroke="none" font-family="Manrope">15</text></svg>
+              </button>
+            </div>
+
+            <div class="player-timeline">
+              <div class="player-track-info">
+                <span class="player-badge">● Студиен български глас</span>
+                <span class="player-time"><span id="timeCur">0:00</span> / <span id="timeDur">0:00</span></span>
+              </div>
+              <input type="range" id="seekBar" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Позиция в аудиото" />
+            </div>
+
+            <div class="player-extras">
+              <button class="chip-btn" id="btnSpeed" title="Скорост на четене">1.0×</button>
+              <button class="chip-btn active" id="btnAutoScroll" title="Автоматично следване на активния абзац">Следи текста</button>
+              <div class="font-controls" aria-label="Размер на шрифта">
+                <button class="chip-btn" id="btnFontDown" aria-label="Намали шрифта">A−</button>
+                <button class="chip-btn" id="btnFontUp" aria-label="Увеличи шрифта">A+</button>
+              </div>
+              <button class="chip-btn chip-subtle" id="btnBrowserTts" title="Алтернативен прочит чрез вградения глас на браузъра">Глас на браузъра</button>
+            </div>
+          </div>
+
+          <div class="reading-meter">
+            <div class="reading-meter-label">
+              <span id="readerSectionTitle">Предговор</span>
+              <span>Прочетено от безплатната част: <strong id="readingPct">0%</strong></span>
+            </div>
+            <div class="reading-meter-track"><div class="reading-meter-fill" id="readingMeterFill"></div></div>
+          </div>
+
+          <audio id="bookAudio" preload="metadata"></audio>
+        </div>
+
+        <!-- Typeset Book Canvas -->
+        <article class="book-paper" id="bookPaper" aria-live="polite"></article>
+
+        <!-- End of Free Part CTA -->
+        <div class="free-end-banner reveal-blur">
+          <div class="free-end-text">
+            <span class="eyebrow">КРАЙ НА БЕЗПЛАТНАТА ЧАСТ</span>
+            <h3>Продължи от Глава 2: „Икономиката на безкрайното правдоподобие“</h3>
+            <p>Очакват те още 11 глави, Епилогът и двете практически приложения — общо 188 страници, готови за четене на всяко устройство.</p>
+          </div>
+          <a href="#buy" class="btn btn-gold">Отключи пълната книга · <span data-price>9,90 €</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TEASER QUOTES FROM LOCKED CHAPTERS -->
+    <section class="section teasers-section" id="teasers" data-zone="Откъси от следващите глави">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal-blur">ПРОБЛЯСЪЦИ ОТВЪД ПРАГА</span>
+          <h2 class="section-title reveal-mask">Пет гласа от заключените глави</h2>
+          <p class="section-sub reveal-blur">
+            Кратки фрагменти от следващите части на книгата. Посочи или докосни карта, за да избистриш мисълта.
+          </p>
+        </div>
+
+        <div class="teasers-grid" id="teasersGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. BUY SECTION (REVOLUT) -->
+    <section class="section buy-section" id="buy" data-zone="Поръчка на пълната книга">
+      <div class="container">
+        <div class="buy-card reveal-blur">
+          <div class="buy-visual">
+            <img src="cover.jpg" alt="Корица на пълното издание Бродът по пълномощно" class="buy-cover" />
+            <div class="buy-price-tag">
+              <span class="price-label">ПЪЛНО ДИГИТАЛНО ИЗДАНИЕ</span>
+              <strong class="price-val" data-price>9,90 €</strong>
+              <span class="price-note">Еднократно · Без абонамент</span>
+            </div>
+          </div>
+
+          <div class="buy-content">
+            <span class="eyebrow">ДИРЕКТНО ОТ АВТОРА · БЕЗ ПОСРЕДНИЦИ</span>
+            <h2 class="buy-title">Вземи пълната книга „Бродът по пълномощно“</h2>
+            <p class="buy-desc">
+              Получаваш пълния професионално оформен PDF файл (188 страници) директно на своя имейл — с всички 12 глави, Епилога, Домашната и институционална харта за 2027–2030 и философските бележки.
+            </p>
+
+            <ul class="buy-perks">
+              <li>Всички 12 глави + Епилог + Приложение А и Приложение Б (188 стр.)</li>
+              <li>Удобен формат за телефон, таблет, компютър и електронен четец</li>
+              <li>Директно плащане през Revolut без комисиони на външни платформи</li>
+            </ul>
+
+            <div class="buy-cta-row">
+              <a id="revolutBuyBtn" href="https://revolut.me/deyan_dinev" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                <span>Купи пълната книга през Revolut</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+
+            <div class="buy-steps">
+              <h4>Как получаваш книгата за минути:</h4>
+              <ol>
+                <li>Натисни бутона и преведи <strong data-price>9,90 €</strong> през Revolut (в бележката можеш да напишеш „Бродът“ и имейла си).</li>
+                <li>
+                  Изпрати кратко писмо до
+                  <a id="authorMailLink" href="mailto:deyan80@gmail.com?subject=%D0%9F%D0%BE%D1%80%D1%8A%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%20%E2%80%9E%D0%91%D1%80%D0%BE%D0%B4%D1%8A%D1%82%20%D0%BF%D0%BE%20%D0%BF%D1%8A%D0%BB%D0%BD%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%E2%80%9C" class="mail-inline">deyan80@gmail.com</a>
+                  <button type="button" class="copy-mail-btn" id="copyMailBtn">Копирай имейла</button>
+                  с името или референцията от плащането.
+                </li>
+                <li>Изпращам ти пълния PDF файл директно в отговор на писмото ти.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT THE AUTHOR -->
+    <section class="section author-section" id="author" data-zone="За автора Деян Динев">
+      <div class="container">
+        <div class="author-grid">
+          <div class="author-badge-card reveal-blur">
+            <div class="author-monogram" aria-hidden="true">ДД</div>
+            <h3>Деян Динев</h3>
+            <p class="author-role">Журналист · Есеист · Независим мислител</p>
+            <div class="author-facts">
+              <div><span>Опит</span><strong>20+ години в Haskovo.info</strong></div>
+              <div><span>Образование</span><strong>Философия &amp; Местно самоуправление</strong></div>
+              <div><span>Град</span><strong>Димитровград, България</strong></div>
+              <div><span>Проекти</span><a href="https://deyan80.github.io" target="_blank" rel="noopener noreferrer">deyan80.github.io</a></div>
+            </div>
+          </div>
+
+          <div class="author-bio reveal-mask">
+            <span class="eyebrow">ЗА АВТОРА</span>
+            <h2 class="section-title">Писана на границата между живия репортаж и философията</h2>
+            <p>
+              <strong>Деян Динев</strong> е български журналист с над двадесет години опит в <em>Haskovo.info</em>, бакалавър по философия и магистър по местно самоуправление. Живее в Димитровград и от години съчетава публицистичния усет към живия детайл с философски интерес към технологиите, езика и човешката отговорност.
+            </p>
+            <p>
+              През последните години работи в ежедневен, откровен диалог със системи за изкуствен интелект и създава десетки дигитални уеб проекти в <a href="https://github.com/Deyan80" target="_blank" rel="noopener noreferrer">GitHub (Deyan80)</a> — изследвайки не просто какво машините могат да изчислят, а как автономният софтуер и въплътената роботика тихо прекрояват човешкото присъствие, грижата и самотата.
+            </p>
+            <blockquote class="author-motto">
+              „Остани буден. Пристъпи в студената вода.“
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Бродът по пълномощно</strong> · © 2027 Деян Динев
+      </div>
+      <div class="footer-links">
+        <a href="#reader">Безплатен прочит</a>
+        <a href="#buy">Купи през Revolut</a>
+        <a href="https://github.com/Deyan80" target="_blank" rel="noopener noreferrer">GitHub · Deyan80</a>
+        <a href="mailto:deyan80@gmail.com">deyan80@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gentle BgGPT Book Assistant -->
+  <button class="bggpt-orb" id="bggptOrb" aria-label="Попитай BgGPT за книгата" aria-expanded="false">
+    <span class="bggpt-orb-ring"></span>
+    <span class="bggpt-orb-dot"></span>
+    <span class="bggpt-orb-label">BgGPT · Книжен гид</span>
+  </button>
+
+  <aside class="bggpt-drawer" id="bggptDrawer" aria-label="BgGPT асистент за книгата" hidden>
+    <div class="bggpt-head">
+      <div>
+        <strong>BgGPT · Книжен гид</strong>
+        <span class="bggpt-sub">Знае всичко за „Бродът по пълномощно“</span>
+      </div>
+      <button class="bggpt-close" id="bggptClose" aria-label="Затвори чата">✕</button>
+    </div>
+    <div class="bggpt-quick" id="bggptQuick"></div>
+    <div class="bggpt-messages" id="bggptMessages"></div>
+    <form class="bggpt-form" id="bggptForm">
+      <input type="text" id="bggptInput" placeholder="Попитай за главите, темите или покупката..." autocomplete="off" />
+      <button type="submit" id="bggptSend">Изпрати</button>
+    </form>
+  </aside>
+
+  <script src="config.js"></script>
+  <script src="book-data.js"></script>
+  <script src="app.js"></script>
+  <script src="bggpt-brodat.js"></script>
+</body>
+</html>
